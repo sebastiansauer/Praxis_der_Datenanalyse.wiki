@@ -1,1 +1,3 @@
-Welcome to the Praxis_der_Datenanalyse wiki!
+Willkommen im Wiki für "Praxis der Datenanalyse"!
+
+Bitte lesen Sie die [Readme.md]() für Informationen zu diesem Repositorium.
